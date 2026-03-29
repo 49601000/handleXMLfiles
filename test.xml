@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <hokenRyouRyoshuzumigakutsuchiShoList>
+    <header>
+      <oshirase>お知らせテスト</oshirase>
+      <jigyoshoNum>12345</jigyoshoNum>
+      <jigyoshoSeiriKigo>67890</jigyoshoSeiriKigo>
+      <nenkinJimusho1>新宿</nenkinJimusho1>
+    </header>
+    <hakkouYmdGengou>令和</hakkouYmdGengou>
+    <hakkouYmdYear>5</hakkouYmdYear>
+    <hakkouYmdMonth>10</hakkouYmdMonth>
+    <hakkouYmdDate>15</hakkouYmdDate>
+    <nouhuMokutekiYmGengou>令和</nouhuMokutekiYmGengou>
+    <nouhuMokutekiYmYear>5</nouhuMokutekiYmYear>
+    <nouhuMokutekiYmMonth>9</nouhuMokutekiYmMonth>
+    <ryoshuNouhuMokutekiYmGengou>令和</ryoshuNouhuMokutekiYmGengou>
+    <ryoshuNouhuMokutekiYmYear>5</ryoshuNouhuMokutekiYmYear>
+    <ryoshuNouhuMokutekiYmMonth>9</ryoshuNouhuMokutekiYmMonth>
+    <nouhuKigenGengou>令和</nouhuKigenGengou>
+    <nouhuKigenYear>5</nouhuKigenYear>
+    <nouhuKigenMonth>10</nouhuKigenMonth>
+    <nouhuKigenDate>31</nouhuKigenDate>
+    <ryoshuDtGengo>令和</ryoshuDtGengo>
+    <ryoshuDtYear>5</ryoshuDtYear>
+    <ryoshuDtMonth>10</ryoshuDtMonth>
+    <ryoshuDtDate>10</ryoshuDtDate>
+    <jigyoshoNameLine1>株式会社テスト</jigyoshoNameLine1>
+    <jigyoushoPostCode>160-0022</jigyoushoPostCode>
+    <jigyoushoShozaichiLine1>東京都新宿区新宿</jigyoushoShozaichiLine1>
+    <jigyoushoShozaichiLine2>1-1-1</jigyoushoShozaichiLine2>
+    <kenkouHokenRyou>10000</kenkouHokenRyou>
+    <kouseiNenkinHokenRyou>20000</kouseiNenkinHokenRyou>
+    <kodomoKosodateKyoshutsuKin>3000</kodomoKosodateKyoshutsuKin>
+    <total>33000</total>
+    <ryoshuKenkouHokenRyou>10000</ryoshuKenkouHokenRyou>
+    <ryoshuKouseiNenkinHokenRyou>20000</ryoshuKouseiNenkinHokenRyou>
+    <ryoshuKodomoKosodateKyoshutsuKin>3000</ryoshuKodomoKosodateKyoshutsuKin>
+    <ryoshuTotal>33000</ryoshuTotal>
+  </hokenRyouRyoshuzumigakutsuchiShoList>
+</Root>
